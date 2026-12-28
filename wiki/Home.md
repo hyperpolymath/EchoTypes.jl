@@ -66,7 +66,8 @@ carries the SoT pin; re-pin a fresh clone if you want to track HEAD.
 | Canonical identity (v0.2.0) | TotalCompletion / OFS / Image / NoSectionGeneric / LossTaxonomy / Entropy / ObsEquivalence | 7 |
 | Audience-facing + LL gap (v0.3.0) | Provenance / Security / ProbabilisticSupport / Differential / LLEncoding | 5 |
 | Aggregation (v0.4.0) | Aggregation (monoid fold, homomorphism law, no-canonical-disaggregation, `pairSum` instance) | 2 |
-| **Total** | **16 Agda modules + semantic-fibre vocabulary exercise** | **21 testsets, 302 passing assertions** |
+| Citations | Every cited Agda lemma is recorded in `test/agda-citations.txt` | 1 |
+| **Total** | **16 Agda modules + semantic-fibre vocabulary exercise** | **22 testsets, 306 passing assertions** |
 
 ## Intentionally NOT mirrored
 
