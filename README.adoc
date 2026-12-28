@@ -247,7 +247,7 @@ cementing-negative `+EchoLLEncoding+` (LL shallow-encoding gap with
 paired source-side no-section). v0.3.0 was never tagged on its own; its
 content ships in v0.4.0, which adds `+EchoAggregation+` (mirrored from
 echo-types `+703dd77+`, not from `+eed4250+`). Test suite:
-*302 passing assertions across 21 testsets*, organised as finite shadows of named Agda lemmas
+*306 passing assertions across 22 testsets*, organised as finite shadows of named Agda lemmas
 plus the semantic-fibre vocabulary exercise over the kernel. Registered
 as `+EchoTypes+` in the hyperpolymath professional registry; *not*
 registered in the Julia General registry and intentionally *not* part of
