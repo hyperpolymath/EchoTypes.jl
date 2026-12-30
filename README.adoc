@@ -237,7 +237,9 @@ green and is the only correctness claim this package makes about itself.
 
 === Status
 
-`+v0.4.0+`. The v0.1.0 surface (`+Echo+`,
+`+v0.4.1+`: the code is unchanged from v0.4.0, but the package has a new UUID.
+If you installed an earlier version, run `+Pkg.rm("EchoTypes")+` and add it
+again. The v0.1.0 surface (`+Echo+`,
 `+EchoResidue+`, `+EchoFiberCount+`, `+EchoThermodynamics+`) and the
 v0.2.0 Tier-1+Tier-2 canonical-identity spine are preserved unchanged;
 v0.3.0 adds executable shadows of the Tier-3 audience-facing spine that
