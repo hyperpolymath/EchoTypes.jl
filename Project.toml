@@ -4,9 +4,15 @@
 #  file's SPDX header and this declaration agree — single, consistent
 #  licence statement, deliberately not a Project-vs-source split.)
 name = "EchoTypes"
-uuid = "a8ca608b-856a-4215-8c3d-f9ffd1705524"
+# The uuid is version 8, as ADR-008 amendment D320 requires for a Julia package
+# that is not in General. It is reproducible with scripts/uuid-v8.js in
+# metadatastician/standards:
+#   c julia-package-identity github.com/hyperpolymath/EchoTypes.jl
+# It replaces the version 4 uuid used up to 0.4.0 (in git history). Never change
+# it once the package is registered in General.
+uuid = "51d4860c-c9a6-8cc4-b14a-2f2d2318991e"
 authors = ["Jonathan D.A. Jewell <6759885+hyperpolymath@users.noreply.github.com>"]
-version = "0.4.0"
+version = "0.4.1"
 
 [compat]
 julia = "1.10"
